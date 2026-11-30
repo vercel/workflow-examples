@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@ai-sdk/react": "^3.0.170",
-    "@next/env": "^15.5.4",
+    "@next/env": "^16.4.6",
     "@radix-ui/react-label": "^2.1.7",
     "@radix-ui/react-slot": "^1.2.3",
     "@workflow/ai": "5.0.5",
@@ -27,7 +27,7 @@
     "drizzle-orm": "^0.31.2",
     "drizzle-zod": "^0.5.1",
     "nanoid": "^5.1.6",
-    "next": "16.2.4",
+    "next": "16.4.6",
     "postgres": "^3.4.4",
     "react": "19.2.3",
     "react-dom": "19.2.3",

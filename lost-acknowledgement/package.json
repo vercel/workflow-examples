@@ -1,0 +1,20 @@
+{
+  "name": "lost-acknowledgement",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@primitivesystemsdev/sdk": "0.2.0",
+    "workflow": "5.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@workflow/vitest": "5.0.15",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vitest": "4.1.12"
+  }
+}

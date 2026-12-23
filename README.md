@@ -9,6 +9,7 @@ This directory contains different examples of how to use the Workflow DevKit.
 - [Flight Booking App](https://github.com/vercel/workflow-examples/tree/main/flight-booking-app) - Example of how to use the Workflow DevKit to build a flight booking app.
 - [FFmpeg Processing](https://github.com/vercel/workflow-examples/tree/main/ffmpeg-processing) - Express + Workflow DevKit example for building FFmpeg-based media processing workflows.
 - [Kitchen Sink](https://github.com/vercel/workflow-examples/tree/main/kitchen-sink) - Comprehensive reference implementation of all core workflow patterns including steps, control flow, streaming, AI integration, hooks, and batching.
+- [Lost Acknowledgement](https://github.com/vercel/workflow-examples/tree/main/lost-acknowledgement) - Recover a duplicate workflow start and retry a job submission after a lost response in a local integration test.
 - [RAG Agent Example](https://github.com/vercel/workflow-examples/tree/main/rag-agent) - Example of how to use the AI SDK with the Workflow DevKit.
 
 ## Framework Integrations

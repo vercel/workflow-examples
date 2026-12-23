@@ -1,0 +1,4 @@
+/node_modules
+/.swc
+/.workflow-data
+/.workflow-vitest
